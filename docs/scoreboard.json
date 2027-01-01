@@ -1,15 +1,15 @@
 {
   "summary": {
-    "n": 96,
+    "n": 97,
     "flares": 16,
     "threshold": 0.1,
     "noaa_threshold": 0.5,
     "model": {
-      "n": 96,
-      "tss": 0.5125,
-      "hss": 0.47674418604651164,
-      "auc": 0.7796875,
-      "brier": 0.12653393490521384
+      "n": 97,
+      "tss": 0.5138888888888888,
+      "hss": 0.47793326157158234,
+      "auc": 0.7808641975308642,
+      "brier": 0.12524146349778892
     },
     "noaa": {
       "n": 95,
@@ -1292,6 +1292,13 @@
     {
       "issued_utc": "2026-12-30T07:27:58.850961+00:00",
       "prob": 0.02984691697976947,
+      "noaa_prob": null,
+      "scoring": "strongest-region/9-window",
+      "actual": false
+    },
+    {
+      "issued_utc": "2026-12-31T07:31:03.842481+00:00",
+      "prob": 0.03412049801802759,
       "noaa_prob": null,
       "scoring": "strongest-region/9-window",
       "actual": false
